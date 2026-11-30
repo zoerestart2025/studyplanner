@@ -1,0 +1,23 @@
+{
+  "lang": "de",
+  "tasks": [
+    {
+      "text": "Datenstrukturen und Algorithmen",
+      "done": true,
+      "course": "",
+      "due": ""
+    },
+    {
+      "text": "Betriebssysteme und Netzwerke",
+      "done": true,
+      "course": "",
+      "due": ""
+    },
+    {
+      "text": "Requirements Engineering und Usability",
+      "done": true,
+      "course": "",
+      "due": ""
+    }
+  ]
+}
