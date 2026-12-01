@@ -1,21 +1,3 @@
-"""StudyPlanner - a small bilingual (DE/EN) task manager built with tkinter.
-
-Changes compared with the first version (UX fixes):
-  1. Language switch shows both options "DE | EN"; the active one is highlighted.
-  2. Better text contrast (TEXT_MUTED is dark enough for a 4.5:1 ratio on cream).
-  3. The celebration button is called "Neue Aufgabe planen" and moves the cursor
-     into the input field.
-  4. The tick box is drawn in code (green box + pixel tick) instead of a tiny image.
-  5. Bigger delete button (32x32 px) with a hover colour, plus an "Undo" bar.
-  6. Study-specific: optional course tag and due date; tasks are sorted by due date
-     and "due today" / "overdue" are highlighted.
-     The date field adds the dots itself (type 12102026 -> 12.10.2026) and has
-     limits: day 01-31, month 01-12, year 20xx, real calendar dates only (no 31.04.,
-     29.02. only in leap years), no dates in the past (ALLOW_PAST_DATES) and at most
-     MAX_YEARS_AHEAD years ahead. Change these two settings near the top of the file.
-  7. root.mainloop() added so the window stays open.
-"""
-
 import json
 import re
 import tkinter as tk
@@ -25,7 +7,7 @@ from tkinter import font as tkfont
 
 BASE_DIR = Path(__file__).parent
 DATA_FILE = BASE_DIR / "tasks.json"
-ASSETS_DIR = BASE_DIR / "assets"  # your pixel-art files live here
+ASSETS_DIR = BASE_DIR / "assets"  
 
 # --- Colour palette ---
 SAGE = "#E2E8D5"
